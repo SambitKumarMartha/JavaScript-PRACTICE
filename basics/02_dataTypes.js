@@ -24,7 +24,9 @@ const user = {                  // object    => stores data in key-value pairs (
 // ==================================================
 // 3. CHECKING TYPES WITH `typeof` OPERATOR
 // ==================================================
-// Note: `typeof` is an operator (not a function), so parentheses are optional.
+/*Note: `typeof` is an operator (not a function), so parentheses are optional.
+  Definition: A unary operator (not a function) that takes a single operand and always
+  returns a lowercase string representing its data type.   */
 console.table({
   number: typeof 2.33,          // "number" (JS has no separate float/int type)
   bigint: typeof bigNum,        // "bigint"
