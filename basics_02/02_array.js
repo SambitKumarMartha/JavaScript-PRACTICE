@@ -45,8 +45,11 @@ console.log("Flattened:", usable_arr);
 // ==================================================
 
 // --- A. Array.isArray(value) -> Reliable type check (since `typeof [] === "object"`) ---
+//this is the reliable way to check for array or object as typeof operator return object for both array and object
 console.log(Array.isArray("sambit")); // false
 console.log(Array.isArray(pandavas)); // true
+console.log(Array.isArray({name:"sambit",age:21}));//false  
+
 
 // --- B. Array.from(iterableOrArrayLike, mapFn?) -> Converts iterables / array-likes into a real Array ---
 console.log(Array.from("sambit"));
